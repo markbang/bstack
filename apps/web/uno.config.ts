@@ -1,3 +1,5 @@
-import { createUnoConfig } from '@repo/uno-config'
+import { createUnoConfig, type UnoConfig } from '@repo/uno-config'
 
-export default createUnoConfig()
+const config: UnoConfig = createUnoConfig()
+
+export default config

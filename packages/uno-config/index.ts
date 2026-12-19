@@ -1,7 +1,10 @@
+import type { UserConfig } from 'unocss'
 import { colors, fonts, shadows } from '@repo/design-tokens'
 import { presetIcons, presetWind4, transformerDirectives, transformerVariantGroup } from 'unocss'
 
-export function createUnoConfig() {
+export type UnoConfig = UserConfig
+
+export function createUnoConfig(): UnoConfig {
   return {
     theme: {
       colors,
