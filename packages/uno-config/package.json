@@ -7,12 +7,12 @@
     ".": "./index.ts"
   },
   "dependencies": {
-    "@iconify-json/lucide": "^1.2.160",
+    "@iconify-json/lucide": "^1.2.168",
     "@repo/design-tokens": "workspace:*",
-    "@unocss/preset-icons": "^66.13.0",
-    "@unocss/preset-wind4": "^66.13.0",
-    "@unocss/transformer-directives": "^66.13.0",
-    "@unocss/transformer-variant-group": "^66.13.0",
-    "unocss": "^66.13.0"
+    "@unocss/preset-icons": "^66.14.0",
+    "@unocss/preset-wind4": "^66.14.0",
+    "@unocss/transformer-directives": "^66.14.0",
+    "@unocss/transformer-variant-group": "^66.14.0",
+    "unocss": "^66.14.0"
   }
 }

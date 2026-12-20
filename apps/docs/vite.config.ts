@@ -1,7 +1,7 @@
 import tailwindcss from '@tailwindcss/vite'
 import { tanstackStart } from '@tanstack/react-start/plugin/vite'
 import react from '@vitejs/plugin-react'
-import mdx from 'fumadocs-mdx/vite'
+import { fumadocsMdx } from 'fumadocs-mdx/vite'
 import { nitro } from 'nitro/vite'
 import { defineConfig } from 'vite'
 
@@ -19,7 +19,7 @@ export default defineConfig({
     strictPort: true,
   },
   plugins: [
-    mdx(await import('./source.config')),
+    fumadocsMdx(),
     tailwindcss(),
     tanstackStart({
       prerender: {

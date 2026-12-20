@@ -1,10 +1,20 @@
-import { docs } from 'collections/server'
 import { type InferPageType, loader } from 'fumadocs-core/source'
 import { lucideIconsPlugin } from 'fumadocs-core/source/lucide-icons'
+import { defineDocs } from 'fumadocs-mdx/macro'
 import { docsContentRoute, docsRoute } from './shared'
 
-export const source = loader({
-  source: docs.toFumadocsSource(),
+const docs = defineDocs({
+  dir: 'content/docs',
+  docs: {
+    postprocess: {
+      includeProcessedMarkdown: true,
+    },
+  },
+})
+
+export const docsClient = docs.client()
+
+export const source = loader(docs.toFumadocsSource(), {
   baseUrl: docsRoute,
   plugins: [lucideIconsPlugin()],
 })

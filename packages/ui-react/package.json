@@ -8,11 +8,11 @@
   },
   "dependencies": {
     "@repo/shared": "workspace:*",
-    "lucide-react": "^1.82.0",
+    "lucide-react": "^1.94.0",
     "react": "^19.3.1"
   },
   "devDependencies": {
-    "@types/react": "^19.3.3"
+    "@types/react": "^19.3.4"
   },
   "peerDependencies": {
     "react": "^19.2.5"

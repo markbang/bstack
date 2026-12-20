@@ -4,8 +4,7 @@
   "compilerOptions": {
     "allowJs": true,
     "paths": {
-      "@/*": ["./src/*"],
-      "collections/*": ["./.source/*"]
+      "@/*": ["./src/*"]
     }
   }
 }
