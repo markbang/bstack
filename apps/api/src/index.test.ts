@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'bun:test'
+
 import {
   CreateUserResponseSchema,
   DeleteUserResponseSchema,
@@ -6,6 +7,7 @@ import {
   UpdateUserResponseSchema,
   UserResponseSchema,
 } from '@repo/contracts'
+
 import { app } from './index'
 
 describe('api', () => {

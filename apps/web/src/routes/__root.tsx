@@ -1,5 +1,6 @@
 import { brand, getApiHealthUrl, getDocsUrl } from '@repo/shared'
 import { createRootRoute, HeadContent, Outlet, Scripts } from '@tanstack/react-router'
+
 import appCss from '../styles.css?url'
 
 export const Route = createRootRoute({
@@ -78,7 +79,7 @@ function RootComponent() {
           <footer className="border-t border-white/10 py-6 text-sm text-white/50">
             <div className="stack-shell flex flex-col gap-2 md:flex-row md:items-center md:justify-between">
               <p>Template-first, intentionally light, ready for real product work.</p>
-              <p>Biome · UnoCSS · HeroUI · TanStack Start</p>
+              <p>Bun · UnoCSS · HeroUI · TanStack Start</p>
             </div>
           </footer>
         </div>

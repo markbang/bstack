@@ -1,6 +1,6 @@
 import {
-  ApiRootResponseSchema,
   apiEndpoints,
+  ApiRootResponseSchema,
   CreateUserInputSchema,
   CreateUserResponseSchema,
   DeleteUserResponseSchema,
@@ -15,6 +15,7 @@ import {
 import { count, eq } from 'drizzle-orm'
 import { Hono } from 'hono'
 import { cors } from 'hono/cors'
+
 import { db, dbFileName } from './db/client'
 import { users } from './db/schema'
 import { env } from './env'

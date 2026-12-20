@@ -1,6 +1,7 @@
 import { openDocs } from '@repo/shared'
 import { Eyebrow, Panel } from '@repo/ui-react'
 import { createFileRoute, useNavigate } from '@tanstack/react-router'
+
 import { CommandStrip } from '@/components/command-strip'
 import { LandingHero } from '@/components/landing-hero'
 import { StackGrid } from '@/components/stack-grid'
@@ -29,8 +30,8 @@ function Home() {
           <div className="mt-4 space-y-3 text-sm leading-6 text-white/72 md:text-base">
             <p>
               Web, docs, desktop, and API are already separated, but the shared developer experience
-              stays small: Bun for installs and workspace tasks, Biome for consistency, and UnoCSS
-              for lightweight utilities and icons.
+              stays small: Bun for installs, workspace tasks, linting and formatting, and UnoCSS for
+              lightweight utilities and icons.
             </p>
             <p>
               Tailwind CSS 4 remains in the React apps where HeroUI and Fumadocs require it, so the

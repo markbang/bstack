@@ -6,12 +6,12 @@ icon: Boxes
 
 ## Application map
 
-| App | Purpose | Notes |
-| --- | --- | --- |
-| `apps/web` | main product shell | TanStack Start + HeroUI |
-| `apps/docs` | documentation site | Fumadocs on TanStack Start |
-| `apps/desktop` | native desktop shell | Electron + SolidJS |
-| `apps/api` | HTTP backend | Hono + Drizzle + Bun SQLite |
+| App            | Purpose              | Notes                       |
+| -------------- | -------------------- | --------------------------- |
+| `apps/web`     | main product shell   | TanStack Start + HeroUI     |
+| `apps/docs`    | documentation site   | Fumadocs on TanStack Start  |
+| `apps/desktop` | native desktop shell | Electron + SolidJS          |
+| `apps/api`     | HTTP backend         | Hono + Drizzle + Bun SQLite |
 
 ## Shared tooling
 
@@ -21,7 +21,7 @@ icon: Boxes
 - `packages/shared` holds workspace metadata and cross-app runtime helpers.
 - `packages/ui-react` holds reusable React presentation primitives for `web` and `docs`.
 - `packages/contracts` holds API-facing DTO and response contracts.
-- Root `biome.json` keeps formatting and linting rules in one place.
+- Root `bunfig.toml` configures Bun's formatter; `bun lint` and `bun fmt` handle code quality.
 - Root scripts run each workspace task with `bun run --filter`.
 
 ## Design choice

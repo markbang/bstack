@@ -1,4 +1,5 @@
 import { join } from 'node:path'
+
 import { app, BrowserWindow, ipcMain, shell } from 'electron'
 
 function createWindow() {

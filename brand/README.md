@@ -4,14 +4,14 @@ The mark is a lowercase **b** sliced into three stacked layers, with a squared b
 
 ## Mark
 
-| File | Use |
-| --- | --- |
-| `logo/bstack-mark.svg` | `currentColor` — inline it to inherit the text color |
-| `logo/bstack-mark-teal.svg` | baked accent, for dark backgrounds |
-| `logo/bstack-mark-ink.svg` | baked ink, for light backgrounds |
-| `logo/bstack-mark-white.svg` | baked paper white |
-| `logo/bstack-app-icon.svg` | squircle app icon |
-| `logo/bstack-favicon.svg` | favicon |
+| File                         | Use                                                  |
+| ---------------------------- | ---------------------------------------------------- |
+| `logo/bstack-mark.svg`       | `currentColor` — inline it to inherit the text color |
+| `logo/bstack-mark-teal.svg`  | baked accent, for dark backgrounds                   |
+| `logo/bstack-mark-ink.svg`   | baked ink, for light backgrounds                     |
+| `logo/bstack-mark-white.svg` | baked paper white                                    |
+| `logo/bstack-app-icon.svg`   | squircle app icon                                    |
+| `logo/bstack-favicon.svg`    | favicon                                              |
 
 ## Lockups
 
@@ -25,12 +25,12 @@ The mark is a lowercase **b** sliced into three stacked layers, with a squared b
 
 ## Palette
 
-| Token | Value |
-| --- | --- |
+| Token  | Value     |
+| ------ | --------- |
 | Accent | `#6ee7d8` |
-| Ink | `#0a0a0b` |
-| Panel | `#0f0f13` |
-| Paper | `#f4f4f5` |
+| Ink    | `#0a0a0b` |
+| Panel  | `#0f0f13` |
+| Paper  | `#f4f4f5` |
 
 ## Note
 

@@ -8,6 +8,7 @@ on:
       - 'packages/**'
       - 'package.json'
       - 'bun.lock'
+      - 'bunfig.toml'
       - '.github/workflows/ci-docs.yml'
   pull_request:
     paths:
@@ -15,6 +16,7 @@ on:
       - 'packages/**'
       - 'package.json'
       - 'bun.lock'
+      - 'bunfig.toml'
       - '.github/workflows/ci-docs.yml'
 
 permissions:

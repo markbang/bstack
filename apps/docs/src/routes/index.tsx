@@ -13,6 +13,7 @@ import {
 import { createFileRoute, Link } from '@tanstack/react-router'
 import { HomeLayout } from 'fumadocs-ui/layouts/home'
 import { ArrowRight, Boxes, ExternalLink, Sparkles } from 'lucide-react'
+
 import { baseOptions } from '@/lib/layout.shared'
 
 const highlights = [

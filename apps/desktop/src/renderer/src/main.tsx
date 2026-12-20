@@ -1,6 +1,7 @@
 import 'virtual:uno.css'
 
 import { render } from '@solidjs/web'
+
 import App from './App'
 import './styles.css'
 

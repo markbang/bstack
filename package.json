@@ -14,7 +14,7 @@
     "typecheck": "bun run --filter='*' check-types",
     "check-types": "bun run --filter='*' check-types",
     "test": "bun run --filter='*' test",
-    "format": "biome format --write .",
+    "format": "bun fmt",
     "check": "bun run lint && bun run typecheck && bun run knip && bun run test && bun run build",
     "commitlint": "commitlint --edit",
     "knip": "knip",
@@ -25,10 +25,10 @@
     "dev:api": "bun run --filter=api dev",
     "db:generate": "bun run --filter=api db:generate",
     "db:migrate": "bun run --filter=api db:migrate",
-    "db:studio": "bun run --filter=api db:studio"
+    "db:studio": "bun run --filter=api db:studio",
+    "format:check": "bun fmt --check"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.11",
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
     "@j178/prek": "^0.6.1",

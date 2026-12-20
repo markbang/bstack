@@ -1,6 +1,7 @@
 import type { WorkspaceApp } from '@repo/shared'
 import { BookOpenText, LaptopMinimalCheck, MonitorSmartphone, ServerCog } from 'lucide-react'
 import type { ReactNode } from 'react'
+
 import { Panel, SurfaceCard } from './primitives'
 
 const iconMap = {

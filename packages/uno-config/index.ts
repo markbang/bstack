@@ -1,5 +1,5 @@
-import type { UserConfig } from 'unocss'
 import { colors, fonts, shadows } from '@repo/design-tokens'
+import type { UserConfig } from 'unocss'
 import { presetIcons, presetWind4, transformerDirectives, transformerVariantGroup } from 'unocss'
 
 export type UnoConfig = UserConfig

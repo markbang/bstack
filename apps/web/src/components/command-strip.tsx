@@ -1,5 +1,6 @@
 import { defaultCommands } from '@repo/shared'
 import { SurfaceCard } from '@repo/ui-react'
+
 import { useCommandStripStore } from '@/stores/command-strip'
 
 export function CommandStrip() {
